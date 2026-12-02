@@ -1,0 +1,76 @@
+baza,sjeme,nacin,epoha,uf1,uar,tocnost
+samm,1,zavrsna,800,0.5151,0.4886,0.7068
+samm,1,prosjek_zadnjih_100,701-800,0.5151,0.4886,0.7068
+samm,1,fiksna_casme2,91,0.5243,0.4905,0.6917
+samm,1,globalna_ispitna,127,0.5550,0.5389,0.6767
+samm,1,najbolja_ispitna,"po iteraciji, medijan 144",0.8171,0.7718,0.8722
+samm,2,zavrsna,800,0.5365,0.5106,0.7143
+samm,2,prosjek_zadnjih_100,701-800,0.5365,0.5106,0.7143
+samm,2,fiksna_casme2,91,0.4497,0.4334,0.6692
+samm,2,globalna_ispitna,728,0.5365,0.5106,0.7143
+samm,2,najbolja_ispitna,"po iteraciji, medijan 800",0.8007,0.7806,0.8722
+samm,3,zavrsna,800,0.4544,0.4426,0.6692
+samm,3,prosjek_zadnjih_100,701-800,0.4544,0.4426,0.6692
+samm,3,fiksna_casme2,91,0.2418,0.2469,0.4737
+samm,3,globalna_ispitna,135,0.5898,0.5644,0.7293
+samm,3,najbolja_ispitna,"po iteraciji, medijan 800",0.8015,0.7658,0.8797
+samm,4,zavrsna,800,0.4214,0.4173,0.6165
+samm,4,prosjek_zadnjih_100,701-800,0.4214,0.4173,0.6165
+samm,4,fiksna_casme2,91,0.5388,0.5161,0.7068
+samm,4,globalna_ispitna,81,0.5687,0.5441,0.7068
+samm,4,najbolja_ispitna,"po iteraciji, medijan 129",0.7873,0.7462,0.8571
+samm,42,zavrsna,800,0.4646,0.4557,0.6767
+samm,42,prosjek_zadnjih_100,701-800,0.4646,0.4557,0.6767
+samm,42,fiksna_casme2,91,0.4416,0.4412,0.6466
+samm,42,globalna_ispitna,101,0.5334,0.5221,0.6992
+samm,42,najbolja_ispitna,"po iteraciji, medijan 210",0.7568,0.7180,0.8571
+casme2,1,zavrsna,800,0.7853,0.7706,0.8276
+casme2,1,prosjek_zadnjih_100,701-800,0.7853,0.7706,0.8276
+casme2,1,fiksna_samm,127,0.7845,0.7734,0.8207
+casme2,1,globalna_ispitna,77,0.8429,0.8389,0.8621
+casme2,1,najbolja_ispitna,"po iteraciji, medijan 124",0.9441,0.9441,0.9517
+casme2,2,zavrsna,800,0.8318,0.8028,0.8621
+casme2,2,prosjek_zadnjih_100,701-800,0.8318,0.8028,0.8621
+casme2,2,fiksna_samm,127,0.8452,0.8265,0.8690
+casme2,2,globalna_ispitna,80,0.8452,0.8265,0.8690
+casme2,2,najbolja_ispitna,"po iteraciji, medijan 800",0.9330,0.9137,0.9448
+casme2,3,zavrsna,800,0.8092,0.8095,0.8207
+casme2,3,prosjek_zadnjih_100,701-800,0.8092,0.8095,0.8207
+casme2,3,fiksna_samm,127,0.8230,0.8237,0.8345
+casme2,3,globalna_ispitna,71,0.8340,0.8313,0.8483
+casme2,3,najbolja_ispitna,"po iteraciji, medijan 101",0.9432,0.9374,0.9517
+casme2,4,zavrsna,800,0.7880,0.7763,0.8138
+casme2,4,prosjek_zadnjih_100,701-800,0.7880,0.7763,0.8138
+casme2,4,fiksna_samm,127,0.7919,0.7887,0.8069
+casme2,4,globalna_ispitna,80,0.8052,0.7906,0.8345
+casme2,4,najbolja_ispitna,"po iteraciji, medijan 800",0.9061,0.8986,0.9172
+casme2,42,zavrsna,800,0.8281,0.8407,0.8345
+casme2,42,prosjek_zadnjih_100,701-800,0.8281,0.8407,0.8345
+casme2,42,fiksna_samm,127,0.7881,0.7828,0.8069
+casme2,42,globalna_ispitna,505,0.8334,0.8445,0.8414
+casme2,42,najbolja_ispitna,"po iteraciji, medijan 800",0.9106,0.9061,0.9241
+smic,1,zavrsna,800,0.6280,0.6310,0.6341
+smic,1,prosjek_zadnjih_100,701-800,0.6280,0.6310,0.6341
+smic,1,fiksna_casme2,91,0.5737,0.5787,0.5732
+smic,1,globalna_ispitna,363,0.6363,0.6405,0.6402
+smic,1,najbolja_ispitna,"po iteraciji, medijan 108",0.7699,0.7678,0.7744
+smic,2,zavrsna,800,0.5606,0.5631,0.5671
+smic,2,prosjek_zadnjih_100,701-800,0.5606,0.5631,0.5671
+smic,2,fiksna_casme2,91,0.5162,0.5282,0.5244
+smic,2,globalna_ispitna,106,0.6103,0.6137,0.6159
+smic,2,najbolja_ispitna,"po iteraciji, medijan 94",0.7759,0.7821,0.7805
+smic,3,zavrsna,800,0.6136,0.6232,0.6159
+smic,3,prosjek_zadnjih_100,701-800,0.6136,0.6232,0.6159
+smic,3,fiksna_casme2,91,0.5144,0.5214,0.5122
+smic,3,globalna_ispitna,124,0.6363,0.6423,0.6402
+smic,3,najbolja_ispitna,"po iteraciji, medijan 102",0.7830,0.7749,0.7866
+smic,4,zavrsna,800,0.5649,0.5678,0.5732
+smic,4,prosjek_zadnjih_100,701-800,0.5649,0.5678,0.5732
+smic,4,fiksna_casme2,91,0.5239,0.5334,0.5244
+smic,4,globalna_ispitna,108,0.6194,0.6321,0.6220
+smic,4,najbolja_ispitna,"po iteraciji, medijan 115",0.7705,0.7720,0.7744
+smic,42,zavrsna,800,0.5783,0.5893,0.5793
+smic,42,prosjek_zadnjih_100,701-800,0.5783,0.5893,0.5793
+smic,42,fiksna_casme2,91,0.5105,0.5089,0.5183
+smic,42,globalna_ispitna,83,0.6292,0.6376,0.6341
+smic,42,najbolja_ispitna,"po iteraciji, medijan 76",0.7486,0.7380,0.7622

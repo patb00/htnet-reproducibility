@@ -1,0 +1,10 @@
+{
+ "torch": "2.10.0+cu128",
+ "cuda": "12.8",
+ "uredaj": "NVIDIA GeForce RTX 5070 Laptop GPU",
+ "python": "3.11.9",
+ "epoha": 800,
+ "chunk": 64,
+ "lr": 5e-05,
+ "model": "HTNet(image_size=28, patch_size=7, dim=256, heads=3, num_hierarchies=3, block_repeats=(2,2,10), num_classes=3)"
+}

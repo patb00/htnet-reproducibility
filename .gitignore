@@ -1,0 +1,7 @@
+# podaci i tuđi repozitoriji ne idu u ovaj repozitorij
+code/repozitoriji/
+code/rezultati_samm/_regije.npz
+**/_regije.npz
+__pycache__/
+*.pyc
+*.tmp.npz
